@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Welcome Home</title>
+</head>
+<body>
+<nav style="border-bottom: 1px solid #ccc; padding-bottom: 10px;">
+    <a href="/">Home</a> |
+    <span th:if="${username == null}">
+            <a href="/login">Sign In</a>
+        </span>
+    <span th:if="${username != null}">
+            Welcome, <strong th:text="${username}">User</strong>! |
+            <a href="/logout">Logout</a>
+        </span>
+</nav>
+
+<h1>Welcome to the Spring Boot Demo</h1>
+<p>This is the landing page. Use the navbar to sign in or register.</p>
+</body>
+</html>

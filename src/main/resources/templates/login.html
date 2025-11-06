@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Login</title>
+</head>
+<body>
+<h1>User Login</h1>
+<p th:if="${param.registered}" style="color: green;">
+    Registration successful! Please log in with your new account.
+</p>
+<p th:if="${param.error}" style="color: red;">
+    Invalid username or password.
+</p>
+<form method="post" th:action="@{/login}">
+    <div>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required/>
+    </div>
+    <br/>
+    <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required/>
+    </div>
+    <br/>
+    <button type="submit">Log In</button>
+</form>
+<p>Don't have an account? <a href="/register">Register here</a></p>
+</body>
+</html>

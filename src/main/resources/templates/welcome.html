@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Authenticated Welcome</title>
+</head>
+<body>
+<nav style="border-bottom: 1px solid #ccc; padding-bottom: 10px;">
+    <a href="/">Home</a> |
+    <span>Welcome, <strong th:text="${username}">User</strong>!</span> |
+    <a href="/logout">Logout</a>
+</nav>
+
+<h1>Welcome, <span th:text="${username}">User</span>!</h1>
+<p>You are now logged in. Your account is stored in the **MongoDB** database.</p>
+</body>
+</html>
